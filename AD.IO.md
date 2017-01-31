@@ -1,0 +1,1 @@
+AD.IO is a C# extension library to simplify common input/output and data management tasks.
