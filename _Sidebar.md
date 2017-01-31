@@ -1,4 +1,4 @@
-## [AD.IO](https://github.com/austindrenski/AD.IO/wiki/AD.IO)
+## [AD.IO](https://github.com/austindrenski/AD.IO/wiki/home)
 * [AD.IO.Compression](https://github.com/austindrenski/AD.IO/wiki/AD.IO.Compression)
 * [AD.IO.Paths](https://github.com/austindrenski/AD.IO/wiki/AD.IO.Paths)
 * [AD.IO.Read](https://github.com/austindrenski/AD.IO/wiki/AD.IO.Read)
