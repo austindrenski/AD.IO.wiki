@@ -1,4 +1,3 @@
-## AD.IO.Compression
 ### GetZipFile
 ```C#
 UrlPath url = "www.google.com/example.zip";
