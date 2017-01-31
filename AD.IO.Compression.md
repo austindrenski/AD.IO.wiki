@@ -1,4 +1,7 @@
 ## GetZipFile
+```C# 
+public static void GetZipFile(this UrlPath urlPath, ZipFilePath zipFilePath, bool overwrite)
+```
 ```C#
 UrlPath url = "www.google.com/example.zip";
 ZipFilePath zip = ZipFilePath.Create("c:/users/example/desktop/example.zip");
@@ -6,6 +9,9 @@ ZipFilePath zip = ZipFilePath.Create("c:/users/example/desktop/example.zip");
 url.GetZipFile(zip, overwrite: true);
 ```
 ## TryGetZipFile
+```C#
+public static void TryGetZipFile(this UrlPath urlPath, ZipFilePath zipFilePath, bool overwrite, string completedMessage)
+```
 ```C#
 UrlPath url = "www.google.com/example.zip";
 ZipFilePath zip = ZipFilePath.Create("c:/users/example/desktop/example.zip");
@@ -16,32 +22,29 @@ url.TryGetZipFile(zip, overwrite: true, "Download successful");
 ```
 ## ExtractZipFile
 ```C#
-ZipFilePath zip = "c:/users/example/desktop/example.zip";
-FilePath outFilePath = FilePath.Create("c:/users/example/desktop/example.txt");
-
-zip.ExtractZipFile(outFilePath, overwrite: true, message: "'zip' extracted to 'outFilePath'");
-
-// Console: 'zip' extracted to 'outFilePath'
+public static void ExtractZipFile(this ZipFilePath zipFilePath, FilePath filePath, bool overwrite)
 ```
-## ExtractZipFile
 ```C#
-ZipFilePath zip = "c:/users/example/desktop/example.zip";
-ZipFilePath outZipFilePath = ZipFilePath.Create("c:/users/example/desktop/example.zip");
-
-zip.ExtractZipFile(outZipFilePath, overwrite: true, message: "'zip' extracted to 'outZipFilePath'");
-
-// Console: 'zip' extracted to 'outZipFilePath'
+public static void ExtractZipFile(this ZipFilePath zipFilePath, FilePath filePath, bool overwrite, string message)
 ```
-## ExtractZipFile
 ```C#
-ZipFilePath zip = "c:/users/example/desktop/example.zip";
-DelimitedFilePath outDelimitedFile = DelimitedFilePath.Create("c:/users/example/desktop/example.csv");
-
-zip.ExtractZipFile(outDelimitedFile, overwrite: true, message: "'zip' extracted to 'outDelimitedFilePath'");
-
-// Console: 'zip' extracted to 'outDelimitedFilePath'
+public static void ExtractZipFile(this ZipFilePath zipFilePath, ZipFilePath outZipFilePath, bool overwrite)
 ```
-## ExtractZipFile
+```C#
+public static void ExtractZipFile(this ZipFilePath zipFilePath, ZipFilePath outZipFilePath, bool overwrite, string completedMessage)
+```
+```C#
+public static void ExtractZipFile(this ZipFilePath zipFilePath, DelimitedFilePath delimitedFilePath, bool overwrite)
+```
+```C#
+public static void ExtractZipFile(this ZipFilePath zipFilePath, DelimitedFilePath delimitedFilePath, bool overwrite, string message)
+```
+```C#
+public static void ExtractZipFile(this ZipFilePath zipFilePath, XmlFilePath xmlFilePath, bool overwrite)
+```
+```C#
+public static void ExtractZipFile(this ZipFilePath zipFilePath, XmlFilePath xmlFilePath, bool overwrite, string message)
+```
 ```C#
 ZipFilePath zip = "c:/users/example/desktop/example.zip";
 XmlFilePath outXmlFilePath = XmlFilePath.Create("c:/users/example/desktop/example.xml");
@@ -51,6 +54,12 @@ zip.ExtractZipFile(outXmlFilePath, overwrite: true, message: "'zip' extracted to
 // Console: 'zip' extracted to 'outXmlFilePath'
 ```
 ## ExtractZipFiles
+```C#
+public static void ExtractZipFile(this ZipFilePath zipFilePath, DirectoryPath directoryPath, bool overwrite)
+```
+```C#
+public static void ExtractZipFile(this ZipFilePath zipFilePath, DirectoryPath directoryPath, bool overwrite, string message)
+```
 ```C#
 ZipFilePath zip = "c:/users/example/desktop/example.zip";
 DirectoryPath directoryPath = "c:/users/example/desktop";
